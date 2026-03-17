@@ -1,0 +1,11 @@
+﻿.next/types/app/students/[studentId]/page.ts(34,29): error TS2344: Type '{ params: { studentId: string; }; }' does not satisfy the constraint 'PageProps'.
+  Types of property 'params' are incompatible.
+    Type '{ studentId: string; }' is missing the following properties from type 'Promise<any>': then, catch, finally, [Symbol.toStringTag]
+src/components/instructor-dashboard-page.tsx(174,20): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'SetStateAction<string>'.
+  Type 'undefined' is not assignable to type 'SetStateAction<string>'.
+src/components/layout/header.tsx(22,17): error TS2339: Property 'loading' does not exist on type 'AuthContextType'.
+src/components/layout/header.tsx(32,75): error TS2339: Property 'email' does not exist on type 'never'.
+src/components/marks-page.tsx(37,32): error TS2305: Module '"@/lib/types"' has no exported member 'Mark'.
+src/components/student-detail-page.tsx(77,9): error TS2353: Object literal may only specify known properties, and 'professorName' does not exist in type 'AbsenceJustificationInput'.
+src/lib/data.ts(11,3): error TS2353: Object literal may only specify known properties, and 'id' does not exist in type 'Course'.
+src/lib/data.ts(18,43): error TS2339: Property 'id' does not exist on type 'Student'.
